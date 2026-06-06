@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Contact - FolioOne Bootstrap Template</title>
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+
+    <!-- Favicons -->
+
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <!-- Vendor CSS Files -->
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+    <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+    <!-- Main CSS File -->
+    <link href="assets/css/main.css" rel="stylesheet">
+  
+</head>
+<style>
+    body {
+        padding-top: 80px;
+    }
+    .btn-outline-pink {
+        color: #ff4da6;
+        border: 2px solid #ff4da6;
+        background: transparent;
+        font-weight: 600;
+        transition: 0.3s ease;
+    }
+
+        .btn-outline-pink:hover {
+            background: #ff4da6;
+            color: #fff;
+            box-shadow: 0 8px 20px rgba(255, 77, 166, 0.3);
+        }
+
+        .btn-outline-pink i {
+            vertical-align: middle;
+        }
+
+    #alertBox {
+        min-width: 320px;
+        font-weight: 500;
+    }
+
+        #alertBox .btn-close {
+            filter: brightness(0);
+        }
+</style>
+<body class="contact-page">
+
+    <header id="header" class="header d-flex align-items-center light-background fixed-top">
+        <div class="container position-relative d-flex align-items-center justify-content-between">
+
+            <nav id="navmenu" class="navmenu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+
+                <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+            </nav>
+
+            <div class="header-social-links">
+                <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
+                <a href="https://www.instagram.com/eisha.codes" class="instagram"><i class="bi bi-instagram"></i></a>
+                <a href="https://pk.linkedin.com/in/eisha-lateef-53514b319"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="linkedin"
+                   aria-label="LinkedIn">
+                    <i class="bi bi-linkedin"></i>
+                </a>
+            </div>
+
+        </div>
+    </header>
+    <main class="main">
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+
+            <!-- Section Title -->
+            <div class="container section-title" data-aos="fade-up">
+                <h2>Contact</h2>
+                <p>Feel free to reach out for collaboration, freelance work, or any web development projects. I’m always open to discussing new ideas and opportunities.</p>
+            </div><!-- End Section Title -->
+
+            <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+                <div class="row g-4 g-lg-5">
+                    <div class="col-lg-5">
+                        <div class="info-box" data-aos="fade-up" data-aos-delay="200">
+                            <h3>Contact Info</h3>
+                            <p>I’m available for freelance work and project discussions. Let’s build something great together.</p>
+
+                            <div class="info-item" data-aos="fade-up" data-aos-delay="300">
+                                <div class="icon-box">
+                                    <i class="bi bi-geo-alt"></i>
+                                </div>
+                                <div class="content">
+                                    <h4>Location</h4>
+                                    <p>Rawalpindi, Pakistan</p>
+
+                                </div>
+                            </div>
+
+
+
+                            <div class="info-item" data-aos="fade-up" data-aos-delay="500">
+                                <div class="icon-box">
+                                    <i class="bi bi-envelope"></i>
+                                </div>
+                                <div class="content">
+                                    <h4>Email Address</h4>
+                                    <p>eisha.lateef.03@gmail.com</p>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7">
+                        <div class="contact-form" data-aos="fade-up" data-aos-delay="300">
+                            <h3>Get In Touch</h3>
+                            <p>
+                                Have a project in mind or need a developer?
+                                Let’s connect and turn your idea into a functional, scalable web solution.
+                            </p>
+
+                            <form id="contact-form">
+
+                                <div class="row g-3">
+
+                                    <div class="col-md-6">
+                                        <label class="form-label">Your Name</label>
+                                        <input type="text" name="name" class="form-control" placeholder="Enter your name" required>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <label class="form-label">Your Email</label>
+                                        <input type="email" name="email" class="form-control" placeholder="Enter your email" required>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <label class="form-label">Subject</label>
+                                        <input type="text" name="subject" class="form-control" placeholder="What is this about?" required>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <label class="form-label">Message</label>
+                                        <textarea name="message" rows="6" class="form-control" placeholder="Write your message..." required></textarea>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-outline-pink w-20 py-2 text-center">
+                                            Send Message <i class="bi bi-send ms-1"></i>
+                                        </button>
+                                    </div>
+
+                                </div>
+
+                            </form>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section><!-- /Contact Section -->
+
+    </main>
+
+
+
+    <!-- Scroll Top -->
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+    <!-- Preloader -->
+    <div id="preloader"></div>
+
+
+
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/php-email-form/validate.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/typed.js/typed.umd.js"></script>
+    <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+
+    <!-- Main JS File -->
+    <script src="assets/js/main.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <script>
+        (function () {
+            emailjs.init("hA8Baa0VVgyi7QbfZ");
+        })();
+
+        document.getElementById("contact-form").addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            const form = this;
+
+            const time = new Date().toLocaleString(); // optional time
+
+            // 1️⃣ EMAIL TO YOU (notification)
+            const sendToYou = emailjs.send(
+                "service_ql7m9he",
+                "template_sdgtyn8",
+                {
+                    name: form.name.value,
+                    email: form.email.value,
+                    subject: form.subject.value,
+                    message: form.message.value,
+                    time: time
+                }
+            );
+
+            // 2️⃣ AUTO REPLY TO CLIENT
+            const sendToClient = emailjs.send(
+                "service_ql7m9he",
+                "template_n7co0em",
+                {
+                    name: form.name.value,
+                    email: form.email.value,
+                    subject: form.subject.value,
+                    message: form.message.value,
+                    time: time
+                }
+            );
+
+            Promise.all([sendToYou, sendToClient])
+                .then(function () {
+                    showAlert(" Message sent successfully!", "success");
+                    form.reset();
+                })
+                .catch(function (error) {
+                    console.log(error);
+                    showAlert(" Failed to send message. Please try again.", "danger");
+                });
+        });
+
+        function showAlert(message, type = 'success') {
+            const alertBox = document.getElementById('alertBox');
+            const alertMessage = document.getElementById('alertMessage');
+
+            // Pink theme
+            alertBox.className =
+                'alert alert-dismissible fade show d-flex align-items-center shadow border-0';
+
+            alertBox.style.backgroundColor = '#ff4da6';
+            alertBox.style.color = '#000';
+            alertBox.style.borderRadius = '12px';
+
+            alertMessage.textContent = message;
+
+            setTimeout(() => {
+                alertBox.classList.remove('show');
+            }, 4000);
+        }
+
+    </script>
+
+
+
+
+
+
+
+
+
+
+    <div id="formAlert" class="position-fixed top-0 end-0 p-3" style="z-index:9999; margin-top:80px;">
+        <div id="alertBox"
+             class="alert alert-dismissible fade shadow border-0"
+             role="alert"
+             style="background:#ff4da6; color:#000; border-radius:12px;">
+
+            <i class="bi bi-check-circle-fill me-2"></i>
+            <span id="alertMessage"></span>
+
+            <button type="button"
+                    class="btn-close"
+                    data-bs-dismiss="alert"></button>
+        </div>
+    </div>
+</body>
+
+
+
+</html>
