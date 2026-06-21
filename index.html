@@ -4,148 +4,806 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Portfolio</title>
+  <title>Eisha Lateef | Portfolio</title>
   <meta name="description" content="">
   <meta name="keywords" content="">
 
-  <!-- Favicons -->
- 
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
-  <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 
-  <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
-  <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
 
-</head>
-<style>
-    body {
-        padding-top: 80px;
+  <style>
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 80px;
     }
-</style>
+
+    body {
+      padding-top: 80px;
+    }
+
+    .portfolio-img img {
+      height: 240px;
+      width: 100%;
+      object-fit: contain;
+      background: #fff;
+      padding: 10px;
+    }
+
+    .portfolio .portfolio-desc-oneline {
+      font-size: 0.72rem;
+      line-height: 1.3;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-bottom: 10px;
+    }
+
+    @media (max-width: 576px) {
+      .portfolio .portfolio-desc-oneline {
+        white-space: normal;
+      }
+    }
+
+    .btn-outline-pink {
+      color: #ff4da6;
+      border: 2px solid #ff4da6;
+      background: transparent;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+
+    .btn-outline-pink:hover {
+      background: #ff4da6;
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(255, 77, 166, 0.3);
+    }
+
+    .btn-outline-pink i {
+      vertical-align: middle;
+    }
+
+    #alertBox {
+      min-width: 320px;
+      font-weight: 500;
+    }
+
+    #alertBox .btn-close {
+      filter: brightness(0);
+    }
+  </style>
+</head>
+
 <body class="index-page">
-    <header id="header" class="header d-flex align-items-center light-background fixed-top">
-        <div class="container position-relative d-flex align-items-center justify-content-between">
+  <header id="header" class="header d-flex align-items-center light-background fixed-top">
+    <div class="container position-relative d-flex align-items-center justify-content-between">
 
-            <nav id="navmenu" class="navmenu">
-                <ul>
-                    <li><a href="index.html" class="active">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="resume.html">Resume</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="portfolio.html">Portfolio</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
 
-                <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
-            </nav>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
 
-            <div class="header-social-links">
-                <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
-                <a href="https://www.instagram.com/eisha.codes" class="instagram"><i class="bi bi-instagram"></i></a>
-                <a href="https://pk.linkedin.com/in/eisha-lateef-53514b319"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="linkedin"
-                   aria-label="LinkedIn">
-                    <i class="bi bi-linkedin"></i>
+      <div class="header-social-links">
+        <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
+        <a href="https://www.instagram.com/eisha.codes" class="instagram"><i class="bi bi-instagram"></i></a>
+        <a href="https://pk.linkedin.com/in/eisha-lateef-53514b319"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="linkedin"
+           aria-label="LinkedIn">
+          <i class="bi bi-linkedin"></i>
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4 align-items-center">
+          <div class="col-lg-6 order-2 order-lg-1">
+            <div class="hero-content">
+              <h1 data-aos="fade-up" data-aos-delay="200">Hello, I'm <span class="highlight">Eisha Lateef</span></h1>
+              <h2 data-aos="fade-up" data-aos-delay="300">  Passionate  <span class="typed" data-typed-items="Web Developer, Web Scraper, Laravel & React Expert "></span></h2>
+              <p data-aos="fade-up" data-aos-delay="400">I turn ideas into powerful digital solutions by building high-performing websites and smart automation systems that save time, boost productivity, and help businesses scale faster.</p>
+              <div class="hero-actions" data-aos="fade-up" data-aos-delay="500">
+                <a href="#portfolio" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Get In Touch</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 order-1 order-lg-2">
+            <div class="hero-image" data-aos="zoom-in" data-aos-delay="300">
+              <div class="image-wrapper">
+                <img src="assets/img/profile/profile-square-11.jpeg" alt="Eisha Lateef" class="img-fluid">
+                <div class="floating-elements">
+                  <div class="floating-card design" data-aos="fade-left" data-aos-delay="700">
+                    <i class="bi bi-palette"></i>
+                    <span>Design</span>
+                  </div>
+                  <div class="floating-card code" data-aos="fade-right" data-aos-delay="800">
+                    <i class="bi bi-code-slash"></i>
+                    <span>Code</span>
+                  </div>
+                  <div class="floating-card creativity" data-aos="fade-up" data-aos-delay="900">
+                    <i class="bi bi-lightbulb"></i>
+                    <span>Ideas</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>About</h2>
+        <p>
+          I'm passionate about blending creativity with clean code to build digital products that truly make an impact.
+        </p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row align-items-center justify-content-between gy-5 mb-5">
+          <div class="col-lg-7" data-aos="fade-right" data-aos-delay="150">
+            <div class="intro-content">
+              <span class="eyebrow">Hello there</span>
+              <h2 class="headline">Hi, I'm <span class="highlight">Eisha Lateef</span> — a creative web developer crafting smart and modern digital solutions</h2>
+              <p class="lead">
+                I specialize in <strong>Laravel</strong> and <strong>React</strong>, building responsive, high-performing websites and applications. Alongside web development, I enjoy creating <strong>automation tools</strong> and <strong>web scrapers</strong> that make data collection and workflows effortless.
+              </p>
+              <p>
+                My goal is to design digital experiences that are not only beautiful but also practical and scalable, helping businesses grow, save time, and shine online. Whether it's a sleek interface or a data-driven system, I bring ideas to life with creativity and precision.
+              </p>
+
+              <div class="cta-group">
+                <a href="#portfolio" class="btn-ghost">
+                  View My Work <i class="bi bi-arrow-up-right"></i>
                 </a>
+                <a href="assets/cv/Eisha-Lateef-CV.pdf" download class="link-underline">
+                  Download Resume <i class="bi bi-download"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5" data-aos="zoom-in" data-aos-delay="250">
+            <figure class="profile-figure text-center text-lg-end">
+              <img src="assets/img/profile/profile-square-11.jpeg" alt="Eisha Lateef" class="img-fluid profile-photo">
+            </figure>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Resume</h2>
+        <p>
+          Motivated Full-Stack Web Developer with professional experience in Laravel, React.js, and Python automation. Skilled in building scalable web applications, developing RESTful APIs, managing databases, and creating intelligent web scraping solutions. Passionate about delivering efficient software solutions, learning emerging technologies, and contributing to high-performing development teams.
+        </p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row">
+          <div class="col-lg-6">
+
+            <div class="resume-item" data-aos="fade-up">
+              <h3 class="resume-title">Education</h3>
+
+              <div class="resume-content">
+                <article class="education-item">
+                  <h4>Bachelor of Computer Science</h4>
+                  <h5>2022 - 2026</h5>
+                  <p class="institution"><em>Barani Institute of Information Technology , Rawalpindi</em></p>
+                  <p>Completed my degree with a CGPA of <strong>3.8</strong>. Gained strong academic knowledge along with practical, real-world development experience throughout my studies.</p>
+                </article>
+              </div>
             </div>
 
-        </div>
-    </header>
+            <div class="resume-item skills-animation" data-aos="fade-up">
+              <h3 class="resume-title">Technical Skills</h3>
 
-    <main class="main">
+              <div class="resume-content">
 
-        <!-- Hero Section -->
-        <section id="hero" class="hero section">
-
-            <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-                <div class="row gy-4 align-items-center">
-                    <div class="col-lg-6 order-2 order-lg-1">
-                        <div class="hero-content">
-                            <h1 data-aos="fade-up" data-aos-delay="200">Hello, I'm <span class="highlight">Eisha Lateef</span></h1>
-                            <h2 data-aos="fade-up" data-aos-delay="300">  Passionate  <span class="typed" data-typed-items="Web Developer, Web Scraper, Laravel & React Expert "></span></h2>
-                            <p data-aos="fade-up" data-aos-delay="400">I turn ideas into powerful digital solutions by building high-performing websites and smart automation systems that save time, boost productivity, and help businesses scale faster.</p>
-                            <div class="hero-actions" data-aos="fade-up" data-aos-delay="500">
-                                <a href="portfolio.html" class="btn btn-primary">View My Work</a>
-                                <a href="contact.html" class="btn btn-outline">Get In Touch</a>
-                            </div>
-
-
-
-
-                        </div>
-                    </div>
-                    <div class="col-lg-6 order-1 order-lg-2">
-                        <div class="hero-image" data-aos="zoom-in" data-aos-delay="300">
-                            <div class="image-wrapper">
-                                <img src="assets/img/profile/profile-square-11.jpeg" alt="Eisha Lateef" class="img-fluid">
-                                <div class="floating-elements">
-                                    <div class="floating-card design" data-aos="fade-left" data-aos-delay="700">
-                                        <i class="bi bi-palette"></i>
-                                        <span>Design</span>
-                                    </div>
-                                    <div class="floating-card code" data-aos="fade-right" data-aos-delay="800">
-                                        <i class="bi bi-code-slash"></i>
-                                        <span>Code</span>
-                                    </div>
-                                    <div class="floating-card creativity" data-aos="fade-up" data-aos-delay="900">
-                                        <i class="bi bi-lightbulb"></i>
-                                        <span>Ideas</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                <div class="skill-item">
+                  <h4>Laravel (Expert - 1+ Year Experience)</h4>
+                  <div class="progress">
+                    <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                  </div>
                 </div>
 
+                <div class="skill-item">
+                  <h4>React.js</h4>
+                  <div class="progress">
+                    <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <h4>Web Scraping & Automation</h4>
+                  <div class="progress">
+                    <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <h4>Databases (MySQL, SQL Server)</h4>
+                  <div class="progress">
+                    <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <h4>.NET</h4>
+                  <div class="progress">
+                    <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <h4>Python (Scripting & Automation)</h4>
+                  <div class="progress">
+                    <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <h4>Frontend (HTML, CSS, JavaScript, PHP)</h4>
+                  <div class="progress">
+                    <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+
+            <div class="resume-item" data-aos="fade-up" data-aos-delay="100">
+              <h3 class="resume-title">Professional Experience</h3>
+
+              <div class="resume-content">
+                <article class="experience-item">
+                  <h4>Web Developer</h4>
+                  <h5>2025 - Present</h5>
+                  <p class="company"><em>Dione, Rawalpindi</em></p>
+                  <ul>
+                    <li> Developed and maintained dynamic web applications using Laravel, ensuring efficient backend functionality and smooth user experience. </li>
+                    <li>Built responsive and interactive user interfaces using React.js and modern web technologies.</li>
+                    <li>Integrated APIs and managed databases to handle data efficiently and support application features.</li>
+                    <li>Created a Python-based web scraper to collect and process real-time data for practical business use.</li>
+                  </ul>
+                </article>
+              </div>
             </div>
 
-        </section><!-- /Hero Section -->
+            <div class="resume-item" data-aos="fade-up" data-aos-delay="100">
+              <h3 class="resume-title">Personal Projects</h3>
 
-    </main>
+              <div class="resume-content">
+                <article class="experience-item">
+                  <h4>Places Web App Laravel & ReactJS</h4>
+                  <ul>
+                    <li>Developed a Places web application using Laravel and React.js to showcase location-based information.</li>
+                    <li>Designed and implemented a responsive and user-friendly interface for better user experience.</li>
+                    <li>Integrated APIs to fetch and display dynamic data related to different places.</li>
+                    <li>Managed backend operations, including database design and data handling using Laravel.</li>
+                    <li>Ensured smooth performance and functionality through testing and debugging.</li>
+                  </ul>
+                </article>
 
-    <footer id="footer" class="footer">
-
-        <div class="container">
-            <div class="copyright text-center ">
+                <article class="experience-item">
+                  <h4>BIIT Director Dashboard for Paper Setting(FYP)</h4>
+                  <ul>
+                    <li>Developed a BIIT Director Dashboard to provide a centralized view of institutional data and operations.</li>
+                    <li>Designed interactive dashboards with charts and reports to support data-driven decision-making.</li>
+                    <li>Implemented role-based access control to ensure secure and authorized data visibility.</li>
+                    <li>Integrated backend APIs and managed database operations for real-time data updates.</li>
+                    <li>Improved system efficiency by optimizing performance and ensuring smooth user experience through testing and debugging.</li>
+                  </ul>
+                </article>
+              </div>
             </div>
+
+          </div>
         </div>
 
-    </footer>
+      </div>
 
-    <!-- Scroll Top -->
-    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+    </section><!-- /Resume Section -->
 
-    <!-- Preloader -->
-    <div id="preloader"></div>
+    <!-- Services Section -->
+    <section id="services" class="services section">
 
-    <!-- Vendor JS Files -->
-    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="assets/vendor/php-email-form/validate.js"></script>
-    <script src="assets/vendor/aos/aos.js"></script>
-    <script src="assets/vendor/typed.js/typed.umd.js"></script>
-    <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-    <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Services</h2>
+        <p>
+          I build scalable web solutions with a strong focus on backend development and interactive frontend experiences. With practical academic and industry experience, I turn ideas into functional, user-friendly digital products.
+        </p>
+      </div>
 
-    <!-- Main JS File -->
-    <script src="assets/js/main.js"></script>
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row justify-content-center g-5">
+
+          <div class="col-md-6" data-aos="fade-right" data-aos-delay="100">
+            <div class="service-item">
+              <div class="service-icon">
+                <i class="bi bi-code-slash"></i>
+              </div>
+              <div class="service-content">
+                <h3>Backend Development (Laravel)</h3>
+                <p>Design and develop secure, scalable, and high-performance backend systems using <strong>Laravel</strong>. I create RESTful APIs and handle complex business logic with a focus on clean architecture.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6" data-aos="fade-left" data-aos-delay="100">
+            <div class="service-item">
+              <div class="service-icon">
+                <i class="bi bi-laptop"></i>
+              </div>
+              <div class="service-content">
+                <h3>Frontend Development (React.js)</h3>
+                <p>Build modern, responsive, and dynamic user interfaces with <strong>React.js</strong>, ensuring seamless user experiences and integration with backend APIs.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6" data-aos="fade-right" data-aos-delay="200">
+            <div class="service-item">
+              <div class="service-icon">
+                <i class="bi bi-database"></i>
+              </div>
+              <div class="service-content">
+                <h3>Web Scraping & Automation</h3>
+                <p>Develop intelligent <strong>web scrapers</strong> and automation tools to gather, process, and analyze data efficiently, helping businesses save time and gain insights.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="service-item">
+              <div class="service-icon">
+                <i class="bi bi-lightbulb"></i>
+              </div>
+              <div class="service-content">
+                <h3>Creative Web Solutions</h3>
+                <p>Transform ideas into digital products with a balance of creativity and functionality. From personal projects to client platforms, I aim to deliver innovative and practical solutions.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section><!-- /Services Section -->
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>My Projects</h2>
+        <p>A selection of projects showcasing my expertise in modern web development.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="200">
+            <li data-filter="*" class="filter-active">All</li>
+            <li data-filter=".filter-csharp">C#</li>
+            <li data-filter=".filter-laravel">Laravel</li>
+            <li data-filter=".filter-web">Web</li>
+          </ul>
+
+          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="300">
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-csharp">
+              <div class="portfolio-card">
+
+                <div class="portfolio-img">
+                  <img src="assets/img/portfolio/trendNest/trendNest1.png"
+                       class="img-fluid"
+                       alt="TrendNest">
+
+                  <div class="portfolio-overlay">
+                    <a href="assets/img/portfolio/trendNest/trendNest1.png"
+                       class="glightbox portfolio-lightbox"
+                       data-gallery="trendnest">
+                      <i class="bi bi-plus"></i>
+                    </a>
+
+                    <a href="assets/img/portfolio/trendNest/trendNest2.png"
+                       class="glightbox"
+                       data-gallery="trendnest"
+                       style="display:none;"></a>
+
+                    <a href="assets/img/portfolio/trendNest/trendNest3.png"
+                       class="glightbox"
+                       data-gallery="trendnest"
+                       style="display:none;"></a>
+
+                    <a href="assets/img/portfolio/trendNest/trendNest4.png"
+                       class="glightbox"
+                       data-gallery="trendnest"
+                       style="display:none;"></a>
+
+                    <a href="https://github.com/eishalateef/TreadNest-shoppingApp"
+                       target="_blank"
+                       class="portfolio-details-link">
+                      <i class="bi bi-link"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="portfolio-info">
+                  <h4>TreadNest Shopping App</h4>
+                  <p>C# Windows Forms E-Commerce System</p>
+
+                  <div class="portfolio-tags">
+                    <span>C#</span>
+                    <span>Windows Forms</span>
+                    <span>SQL Server</span>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-web">
+              <div class="portfolio-card">
+
+                <div class="portfolio-img">
+                  <img src="assets/img/portfolio/scraper/scraper1.png"
+                       class="img-fluid"
+                       alt="Movie Scraper System">
+
+                  <div class="portfolio-overlay">
+                    <a href="assets/img/portfolio/scraper/scraper1.png"
+                       class="glightbox portfolio-lightbox"
+                       data-gallery="scraper">
+                      <i class="bi bi-plus"></i>
+                    </a>
+
+                    <a href="assets/img/portfolio/scraper/scraper3.png"
+                       class="glightbox"
+                       data-gallery="scraper"
+                       style="display:none;"></a>
+
+                    <a href="assets/img/portfolio/scraper/scraper4.png"
+                       class="glightbox"
+                       data-gallery="scraper"
+                       style="display:none;"></a>
+
+                    <a href="assets/img/portfolio/scraper/scraper5.png"
+                       class="glightbox"
+                       data-gallery="scraper"
+                       style="display:none;"></a>
+
+                    <a href="assets/img/portfolio/scraper/scraper6.png"
+                       class="glightbox"
+                       data-gallery="scraper"
+                       style="display:none;"></a>
+
+                    <a href="https://github.com/eishalateef/movie-scraper"
+                       target="_blank"
+                       class="portfolio-details-link">
+                      <i class="bi bi-link"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="portfolio-info">
+                  <h4>Movie Data Automation System</h4>
+                  <p>Cinema Scraper + IMDb Data Integration</p>
+
+                  <div class="portfolio-tags">
+                    <span>Python</span>
+                    <span>Selenium</span>
+                    <span>Web Scraping</span>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-csharp">
+              <div class="portfolio-card">
+
+                <div class="portfolio-img">
+                  <img src="assets/img/portfolio/fyp/main.png"
+                       class="img-fluid"
+                       alt="BIIT Director Dashboard">
+
+                  <div class="portfolio-overlay">
+                    <a href="assets/img/portfolio/fyp/fyp1.png"
+                       class="glightbox portfolio-lightbox"
+                       data-gallery="fyp">
+                      <i class="bi bi-plus"></i>
+                    </a>
+
+                    <a href="assets/img/portfolio/fyp/fyp2.png"
+                       class="glightbox"
+                       data-gallery="fyp"
+                       style="display:none;"></a>
+
+                    <a href="assets/img/portfolio/fyp/fyp3.png"
+                       class="glightbox"
+                       data-gallery="fyp"
+                       style="display:none;"></a>
+
+                    <a href="assets/img/portfolio/fyp/fyp4.png"
+                       class="glightbox"
+                       data-gallery="fyp"
+                       style="display:none;"></a>
+
+                    <a href="https://github.com/eishalateef/biit-director-dashboardForPaperSetting"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="portfolio-details-link">
+                      <i class="bi bi-link"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="portfolio-info">
+                  <h4>BIIT Director Dashboard (FYP)</h4>
+                  <p class="portfolio-desc-oneline">Paper Management System</p>
+
+                  <div class="portfolio-tags">
+                    <span>.NET</span>
+                    <span>React JS</span>
+                    <span>SQL Server</span>
+                    <span>REST API</span>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Portfolio Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+        <p>Feel free to reach out for collaboration, freelance work, or any web development projects. I'm always open to discussing new ideas and opportunities.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-5">
+            <div class="info-box" data-aos="fade-up" data-aos-delay="200">
+              <h3>Contact Info</h3>
+              <p>I'm available for freelance work and project discussions. Let's build something great together.</p>
+
+              <div class="info-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="icon-box">
+                  <i class="bi bi-geo-alt"></i>
+                </div>
+                <div class="content">
+                  <h4>Location</h4>
+                  <p>Rawalpindi, Pakistan</p>
+                </div>
+              </div>
+
+              <div class="info-item" data-aos="fade-up" data-aos-delay="500">
+                <div class="icon-box">
+                  <i class="bi bi-envelope"></i>
+                </div>
+                <div class="content">
+                  <h4>Email Address</h4>
+                  <p>eisha.lateef.03@gmail.com</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="contact-form" data-aos="fade-up" data-aos-delay="300">
+              <h3>Get In Touch</h3>
+              <p>
+                Have a project in mind or need a developer?
+                Let's connect and turn your idea into a functional, scalable web solution.
+              </p>
+
+              <form id="contact-form">
+
+                <div class="row g-3">
+
+                  <div class="col-md-6">
+                    <label class="form-label">Your Name</label>
+                    <input type="text" name="name" class="form-control" placeholder="Enter your name" required>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label">Your Email</label>
+                    <input type="email" name="email" class="form-control" placeholder="Enter your email" required>
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label">Subject</label>
+                    <input type="text" name="subject" class="form-control" placeholder="What is this about?" required>
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label">Message</label>
+                    <textarea name="message" rows="6" class="form-control" placeholder="Write your message..." required></textarea>
+                  </div>
+
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-outline-pink w-20 py-2 text-center">
+                      Send Message <i class="bi bi-send ms-1"></i>
+                    </button>
+                  </div>
+
+                </div>
+
+              </form>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer">
+    <div class="container">
+      <div class="copyright text-center ">
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <div id="preloader"></div>
+
+  <div id="formAlert" class="position-fixed top-0 end-0 p-3" style="z-index:9999; margin-top:80px;">
+    <div id="alertBox"
+         class="alert alert-dismissible fade shadow border-0"
+         role="alert"
+         style="background:#ff4da6; color:#000; border-radius:12px;">
+
+      <i class="bi bi-check-circle-fill me-2"></i>
+      <span id="alertMessage"></span>
+
+      <button type="button"
+              class="btn-close"
+              data-bs-dismiss="alert"></button>
+    </div>
+  </div>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+
+  <script src="assets/js/main.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <script>
+    (function () {
+      emailjs.init("hA8Baa0VVgyi7QbfZ");
+    })();
+
+    document.getElementById("contact-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const form = this;
+      const time = new Date().toLocaleString();
+
+      const sendToYou = emailjs.send(
+        "service_ql7m9he",
+        "template_sdgtyn8",
+        {
+          name: form.name.value,
+          email: form.email.value,
+          subject: form.subject.value,
+          message: form.message.value,
+          time: time
+        }
+      );
+
+      const sendToClient = emailjs.send(
+        "service_ql7m9he",
+        "template_n7co0em",
+        {
+          name: form.name.value,
+          email: form.email.value,
+          subject: form.subject.value,
+          message: form.message.value,
+          time: time
+        }
+      );
+
+      Promise.all([sendToYou, sendToClient])
+        .then(function () {
+          showAlert(" Message sent successfully!", "success");
+          form.reset();
+        })
+        .catch(function (error) {
+          console.log(error);
+          showAlert(" Failed to send message. Please try again.", "danger");
+        });
+    });
+
+    function showAlert(message, type = 'success') {
+      const alertBox = document.getElementById('alertBox');
+      const alertMessage = document.getElementById('alertMessage');
+
+      alertBox.className =
+        'alert alert-dismissible fade show d-flex align-items-center shadow border-0';
+
+      alertBox.style.backgroundColor = '#ff4da6';
+      alertBox.style.color = '#000';
+      alertBox.style.borderRadius = '12px';
+
+      alertMessage.textContent = message;
+
+      setTimeout(() => {
+        alertBox.classList.remove('show');
+      }, 4000);
+    }
+  </script>
 
 </body>
 

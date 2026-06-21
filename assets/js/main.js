@@ -49,6 +49,44 @@
   });
 
   /**
+   * Highlight active nav link on scroll (single-page)
+   */
+  const navLinks = document.querySelectorAll('#navmenu a[href^="#"]');
+  const navSections = Array.from(navLinks)
+    .map(link => {
+      const section = document.querySelector(link.getAttribute('href'));
+      return section ? { link, section } : null;
+    })
+    .filter(Boolean);
+
+  function setActiveNavLink() {
+    if (!navSections.length) return;
+
+    const scrollPos = window.scrollY + 120;
+    let current = navSections[0];
+
+    navSections.forEach(item => {
+      if (item.section.offsetTop <= scrollPos) {
+        current = item;
+      }
+    });
+
+    navLinks.forEach(link => link.classList.remove('active'));
+    current.link.classList.add('active');
+  }
+
+  window.addEventListener('load', () => {
+    setActiveNavLink();
+    if (window.location.hash) {
+      const target = document.querySelector(window.location.hash);
+      if (target) {
+        target.scrollIntoView();
+      }
+    }
+  });
+  document.addEventListener('scroll', setActiveNavLink);
+
+  /**
    * Toggle mobile nav dropdowns
    */
   document.querySelectorAll('.navmenu .toggle-dropdown').forEach(navmenu => {
